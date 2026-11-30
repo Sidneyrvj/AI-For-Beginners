@@ -21,6 +21,8 @@
 
 ## CHECKLIST DE VERIFICAÇÃO (fazer antes de gravar)
 
+> **Status:** checklist confirmado pelo responsável editorial em 30/11/2026.
+
 Abra as notas oficiais em support.rockstargames.com e confira:
 
 - [ ] Número da versão: Title Update 930.087.001; PS5 01.003.000.
