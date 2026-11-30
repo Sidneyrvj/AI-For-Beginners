@@ -1,7 +1,7 @@
 # 6 ESTRELAS — ROTEIRO
 ## "A Rockstar consertou GTA 6. O que a lista de correções revela"
 
-**Formato:** vídeo longo, ~11 min (≈1.700 palavras de locução a ~155 palavras/min) + Short derivado (no fim).
+**Formato:** vídeo longo, ~11 min (≈1.550 palavras de locução, ~10 min de fala a ~155 palavras/min) + Short derivado (no fim).
 **Pauta:** 01 do relatório de 30/11/2026 — atualização de 30/11 (Title Update 930.087.001 / PS5 01.003.000).
 **Ângulo:** não é um resumo de patch notes (o Universo Paralelo já fez e dominou). É uma investigação: o que a lista revela sobre o lançamento, o padrão da Rockstar e o que ficou de fora.
 
@@ -31,6 +31,8 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 - [ ] Polícia: procurado sem testemunhas; nível subindo e descendo errado; alarmes e câmeras.
 - [ ] Parceiro controlado pela IA: preso ao andar, batendo o carro, ignorando cobertura.
 - [ ] Troca de personagem bloqueada.
+- [ ] Personagem preso em lojas, garagens e elevadores; flutuando ou afundando no chão.
+- [ ] Câmera do celular travando em primeira pessoa; armas invisíveis sem dano a longa distância.
 - [ ] Veículos: sumindo, atravessando o chão, peso errado, **para-choque caindo com facilidade**.
 - [ ] Gráficos: texturas, reflexos, sombras piscando, estradas borradas, objetos surgindo de repente.
 - [ ] Lojas: roupas sumindo do guarda-roupa; oficinas fechadas sem motivo.
@@ -72,6 +74,7 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 
 > No dia 30 de novembro, a Rockstar liberou a atualização 930.087.001 de GTA 6. No PlayStation 5, ela aparece como versão 1.003. `[OFICIAL*]`
 > No Xbox Series X e S, chegou para todo mundo de uma vez. No PS5, a liberação está sendo feita em ondas: se o seu console ainda não baixou, não é defeito, é o cronograma. `[REPORTADO: Universo Paralelo, 30/11]`
+> Para conferir se você já está na versão nova, abra as informações do jogo no seu console e veja o número da versão. Se aparecer 1.003 no PS5, você já tem tudo o que eu vou mostrar aqui. `[VERIFICAR o caminho do menu em cada console]`
 > E o ritmo chama atenção. O jogo saiu no dia 19 de novembro `[VERIFICAR]`. Três dias depois, já tinha recebido a primeira correção `[REPORTADO: JuiceHead]`. Agora, em menos de duas semanas, chega uma segunda, muito maior.
 > `[PAUSA]`
 > Para entender por que isso importa, a gente precisa voltar ao primeiro problema que explodiu na comunidade. Um problema que não tinha nada a ver com tiro, carro ou missão.
@@ -121,7 +124,10 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 > NPCs que ficavam parados, que surgiam do nada na sua frente ou que nem reagiam quando você tentava assaltar. Bares e boates vazios ou fechados. E os famosos peixes flutuando acima da água. `[OFICIAL*]`
 > A polícia também mudou. A nota fala em nível de procurado disparando **sem testemunhas** e em estrelas subindo e descendo de forma errada, além de falhas em alarmes e câmeras. `[OFICIAL*]`
 > Isso é importante, porque o sistema de procurado é o coração de qualquer GTA. Se ele parece injusto, o jogo inteiro parece injusto.
+> E o seu próprio personagem também ganhou ajustes. A nota cita o jogador que ficava preso dentro de lojas, garagens e elevadores, e o personagem que flutuava no ar ou afundava no chão. `[OFICIAL*]`
+> Tem até um bug que muita gente usava de propósito: a câmera do celular travava a visão em primeira pessoa. Também foi corrigido. Assim como as armas que ficavam invisíveis e não causavam dano a longa distância. `[OFICIAL*]`
 > E tem a parceria: quando você controla o Jason, a Lucia fica com a inteligência artificial, e vice-versa. A Rockstar diz ter corrigido o parceiro que ficava preso ao andar, batia o carro e ignorava a cobertura no meio do tiroteio. `[OFICIAL*]`
+> E a própria troca entre os dois, que às vezes ficava bloqueada sem motivo, também entrou na lista. `[OFICIAL*]`
 
 **Camada 3 — o que só irritava**
 
@@ -131,6 +137,8 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 > Roupa comprada que sumia do guarda-roupa. Oficina fechada sem motivo. Carro que atravessava o chão, tinha o peso errado ou perdia o para-choque numa batidinha. `[OFICIAL*]`
 > Sombras piscando, estradas borradas e objetos surgindo do nada na pista. `[OFICIAL*]`
 > E até as atividades paralelas entraram na lista: saltos acrobáticos, sinuca, minigolfe, pesca e o videogame da casa do Jason. `[OFICIAL*]`
+> No fim da nota, aparecem os itens mais discretos: o GPS, colisões do mapa, os juros pagos nas contas bancárias do jogo e o conteúdo da Ultimate Edition, que não aparecia na loja para alguns jogadores. `[OFICIAL*]`
+> Se você comprou a edição especial e não achou os itens, vale olhar de novo.
 
 *~430 palavras*
 
@@ -165,6 +173,8 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 > **A segunda é a transferência de dinheiro** entre os personagens. Hoje, pelo que os jogadores relatam, ou você transfere tudo, ou precisa ficar ajustando o valor na mão. `[COMUNIDADE]` É o tipo de detalhe pequeno que aparece em todo vídeo de reclamação.
 > **E a terceira é a maior de todas: desempenho.**
 > Segundo a análise da Digital Foundry, GTA 6 cai abaixo de 30 quadros por segundo tanto no PS5 quanto no Xbox Series X, e isso acontece com mais frequência no PS5. `[REPORTADO: Digital Foundry, via JuiceHead]` O PS5 Pro seria o único a se manter estável nos 30. `[REPORTADO]`
+> E o Xbox Series S, o console mais fraco, cai abaixo dos 30 com frequência, mesmo usando uma tecnologia de reconstrução de imagem que leva o jogo de 720p para 1080p. `[REPORTADO: Digital Foundry, via JuiceHead]`
+> Isso abriu outra discussão: se essa tecnologia existe no Series S, por que não é usada nos consoles mais fortes para ganhar desempenho? Até agora, a Rockstar não explicou. `[COMUNIDADE · VERIFICAR se houve resposta]`
 > A nota fala em melhorias gerais de desempenho e corrige um erro de leitura de FPS no Xbox ao retomar o jogo `[OFICIAL*]`. Mas um modo de 60 quadros, que muita gente esperava, não está lá. `[VERIFICAR]`
 > `[PAUSA]`
 > E existe ainda um debate que nenhuma nota resolve: depois da primeira atualização, parte da comunidade passou a acusar o jogo de ter ficado com visual pior: menos trânsito, iluminação diferente, noites mais claras. `[COMUNIDADE]`
@@ -202,7 +212,7 @@ Abra as notas oficiais em support.rockstargames.com e confira:
 
 *~80 palavras*
 
-**Total estimado:** ~1.505 palavras de locução ≈ 9:45 de fala. Com respiros, imagens sem voz e o fecho, o vídeo fica entre **10:30 e 11:30**.
+**Total estimado:** ~1.550 palavras de locução ≈ 10:00 de fala. Com respiros, imagens sem voz e o fecho, o vídeo fica entre **10:45 e 11:30**. Se a sua leitura for mais rápida que 155 palavras/min, segure as pausas marcadas em vez de acrescentar texto.
 
 ---
 
