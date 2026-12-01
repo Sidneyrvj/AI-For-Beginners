@@ -40,7 +40,7 @@ Use **“Programar”** no upload (suba hoje à noite como programado) — assim
 
 | Conceito | Texto | Composição | Paleta | Emoção |
 |---|---|---|---|---|
-| **A — A chuva voltou?** | A CHUVA / VOLTOU? | Estrada molhada com o carro amarelo; texto à esquerda sobre degradê escuro; selo 6★ no topo | #0C0D12 · #FFC53D · #F5F5F0 | Dúvida / alívio |
+| **A — A chuva voltou?** | A CHUVA / VOLTOU? | Estrada molhada com o carro amarelo; texto à esquerda sobre degradê escuro | #0C0D12 · #FFC53D · #F5F5F0 | Dúvida / alívio |
 | **B — Antes/depois** | ANTES · DEPOIS · CONSERTARAM? | Tela dividida sol × chuva, mesmo carro, faixa dourada no meio | #0C0D12 · #FFC53D · #F5F5F0 | Comparação |
 | **C — Checklist** | ✓ CLIMA · ✓ MISSÕES · ✗ E O RESTO? | Lista à esquerda, personagem à direita; ✗ em vermelho no último item | #0C0D12 · #FFC53D · #E6483C | Curiosidade pelo que falta |
 
