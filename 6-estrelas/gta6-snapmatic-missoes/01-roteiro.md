@@ -16,11 +16,15 @@ Todas as fontes abaixo são guias e matérias de terceiros, lidas direto nas pá
 | F3 | iTech Post (Gio Farley) — "Snapmatic Turns In-Game Social Media Scrolling Into Hidden Mission Discoveries" | 30/11/2026 | Relato dos revisores da IGN: post leva a missão; cadeia notícias → Snapmatic; quadros de aviso e rádio |
 | F4 | ComicBook.com (Darrus Myles Jr.) — "Every Major Missable Mission & Reward in Each Chapter" | 25/11/2026 | Post do 1010 no Capítulo 3; quando o post some; guia em atualização |
 | F5 | Critical Hits (Eric Arraché) — "GTA 6 esconde uma Grotti Cheetah grátis atrás de cinco murais" | 26/11/2026 | Nome do post, os cinco murais, garagem, recompensa; outra data para o post sumir |
+| F6 | YouTube — GosuNoob, "Grotti Cheetah GTA 6 1010 Murals" (tCO1dXCyCDk) | 28/11/2026 | Post do 1010 apareceu após algumas missões do Cap. 3; "provavelmente" some até o assalto final do Cap. 3; código 1010 |
+| F7 | YouTube — Maka91Productions, "Free 1010 Grotti Supercar (MISSABLE)" (pQtcdmYhUgE) | 30/11/2026 | Relato em primeira pessoa: post some por volta da metade do Cap. 3 (~48–51% da história); ele perdeu no próprio save |
 
 ## Divergências entre as fontes (e como o vídeo trata)
 1. **Quando o post do 1010 some.** F4 (ComicBook): some quando começa a preparação do assalto ao banco, ainda no Capítulo 3. F5 (Critical Hits): "há relatos" de que some depois do início do Capítulo 4. **Tratamento:** o vídeo apresenta as duas versões, atribuídas, e recomenda a leitura mais cautelosa (F4) + salvamento manual.
 2. **Os murais são "Snapmatic"?** F2 diz que o item do carro os descreve como quebra-cabeças do Snapmatic, mas que você os coleta tirando uma foto normal com o app Câmera, no ponto marcado. Nada é postado. F5 também diz que a foto é feita com o celular do personagem. **Tratamento:** o vídeo explica a diferença.
 3. **Correção ao que eu escrevi antes:** na primeira análise tratei a fazenda do avião como confirmada por uma segunda fonte. Na leitura completa, ela vem **só do relato da IGN, via F3**. O nome "Kyle" não aparece nas páginas lidas e **não é usado**.
+
+**Atualização de 04/12 (após a gravação):** F6 e F7 reforçam a versão do ComicBook (o post some dentro do Capítulo 3). F5 (Capítulo 4) fica isolada. A narração já gravada continua correta, porque apresenta a divergência e recomenda resolver cedo; o cartão do Bloco 8 ganha uma linha com F6/F7. Também divergem sobre o registro do carro (F6: registrado ao entrar; F7: custa 30 mil para registrar). A narração não fala de registro.
 
 ## Checagem pendente (marcar antes de publicar)
 - [ ] Se o responsável editorial jogar: confirmar no jogo em que ponto exato o post do 1010 deixa de aparecer. Se não puder testar, manter as duas versões no ar, como está no roteiro.
