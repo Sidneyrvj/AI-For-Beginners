@@ -44,3 +44,12 @@ Fundo desfocado + recorte 1080×810 (igual ao Short dos peixes). Imagens: GN pos
 ## Avisos
 - **Direitos:** os três vídeos são de outros criadores. O mais seguro é pedir autorização a eles ou usar gravações próprias; com material de terceiros, o vídeo pode receber reivindicação de Content ID.
 - **Trilha:** mesma trilha suave sintética dos vídeos anteriores (sem problema de direitos), entregue em faixa separada para troca.
+
+## Montagem final (05/12/2026)
+- **Longo:** 6:49 (6:29 de voz + 20 s de tela final), 1080p30, −14,1 LUFS, pico −1,2 dBFS.
+- **Short:** 0:25,6, 1080×1920, −15,3 LUFS.
+- Imagens usadas: GosuNoob (GN) e Obviyus Tutorials (OB). O vídeo do Maka91 não foi baixado; o fecho usa o Cheetah rodando do próprio GosuNoob.
+- A logo do GosuNoob foi removida por recorte (1600×900 a partir de x=300). As janelas com o botão "inscreva-se" dos dois canais foram evitadas.
+- Bloco 5: o feed do GosuNoob mostra o post **@McKittrick_Farms** ("Messed up my arm so I'm lookin' for a pilot", local Frogswater). Ele aparece com a legenda "No feed: @McKittrick_Farms procura um piloto", sem afirmar que é o mesmo post citado pelo revisor da IGN.
+- Bloco 8: o cartão de divergência ganhou a linha "Vídeos-guia de GosuNoob (28/11) e Maka91 (30/11) também apontam para o Capítulo 3".
+- Revisar de ouvido: "aberta" no longo (6:23) e "avançar" no Short (0:22) — o reconhecimento de voz corta o final; pelo sinal parece só a sílaba final fraca.
