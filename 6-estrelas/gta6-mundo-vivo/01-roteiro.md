@@ -107,3 +107,13 @@ A Rockstar mapeou uma rede de tráfico de drogas por trás das gangues de GTA 6.
 - **Trilha:** pad sintético suave em faixa separada (`trilha.wav`), pode ser trocada.
 - **Revisar de ouvido:** "Mapiá" no lugar de "Mapear" em 0:19 e em 1:00 pode ser só erro do reconhecimento automático; conferir se a palavra está clara.
 - **Ainda pendente:** conferência da entrevista original da IGN (ver lista acima).
+
+## Thumbnails (09/12/2026) — pasta `thumbnails/`
+| Conceito | Texto | Quadro | Emoção |
+|---|---|---|---|
+| **A — Simulado ou só planejado?** | SIMULADO OU / SÓ PLANEJADO? | Ocean Drive ao entardecer, calçada cheia, neon | Dúvida legítima (a tese do vídeo) |
+| **C — Mapear ≠ simular** | MAPEAR / ≠ SIMULAR | Rodovia noturna, skyline | Clareza (a distinção central) |
+| B — E quando você não olha? | E QUANDO / VOCÊ NÃO / OLHA? | Jason caminhando à noite | Curiosidade (reserva) |
+Paleta: #0C0D12 · #FFC53D · #F5F5F0. 1280×720, abaixo de 2 MB. Sem selo do canal; canto inferior direito livre.
+**Recomendação: teste A × C.** Os dois complementam o título sem repeti-lo e não prometem nada que o vídeo não entrega. B repete a ideia do título ("quando você não está olhando"), por isso fica de reserva.
+**Capas dos Shorts (1080×1920):** `capa_short_mundo_vivo.jpg` ("MAPEADO ≠ SIMULADO / ninguém confirmou o que roda") e `capa_short_tga.jpg` ("8 INDICAÇÕES NO TGA / e o Jogo do Ano em disputa").
