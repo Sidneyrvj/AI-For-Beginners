@@ -62,12 +62,12 @@ A Rockstar mapeou uma rede de tráfico de drogas por trás das gangues de GTA 6.
 
 ⏱️ CAPÍTULOS
 0:00 A pergunta
-0:35 Quem disse o quê
-1:40 Mapear ou simular?
-2:50 O que a imprensa disse
-4:00 O resto do mundo
-5:35 Resumo
-6:05 Conclusão
+0:29 Quem disse o quê
+0:58 Mapear ou simular?
+1:30 O que a imprensa disse
+1:57 O resto do mundo
+2:42 Resumo
+2:53 Conclusão
 
 📌 FONTES
 • IGN — entrevista com Steven Messinger (via reportagens)
@@ -97,3 +97,13 @@ A Rockstar mapeou uma rede de tráfico de drogas por trás das gangues de GTA 6.
 - [ ] Ler a entrevista original da IGN e confirmar o cargo de Messinger e as palavras sobre "fragmentos" e "máquina".
 - [ ] Confirmar que a Rockstar não detalhou a simulação em outra fonte oficial.
 - [ ] Conferir a atribuição da fala sobre o "todo dirigido" ao desenvolvedor correto.
+
+## Montagem final (09/12/2026)
+- **Voz recebida:** longo 3:18,6 (os tempos dos blocos acima eram estimativas e ficaram mais longos que a voz real; os capítulos da descrição já usam os tempos reais), Short 0:18,7.
+- **Longo:** 3:38,6 (3:18,6 de voz + 20 s de tela final), 1920×1080, 30 fps, −14,3 LUFS, pico −1,3 dBFS.
+- **Short:** 0:20,0, 1080×1920, −15,0 LUFS.
+- **Imagens:** só pasta Cenários do acervo do curso (16x9 e 9x16): picape na cidade, picape à noite, Ocean Drive, cruzamento ao entardecer, metrô elevado, orla à noite, rodovia ao anoitecer, ponte estaiada, calçadão noturno, helicóptero sobre a cidade, supercarro roxo. Clipes de NPC ficaram de fora (HUD ou cenas violentas, fora do tom).
+- **Rótulos na tela:** "Imagens ilustrativas… não provam simulação fora da tela" (0:00 e 2:33), "REPORTADO" (0:35), cartão da cadeia mapeada (0:46), cartão Mapear × Simular (0:58), cartão PC Gamer × outras coberturas (1:30), "Minha leitura — não é declaração da Rockstar" (2:23), resumo REPORTADO / REPORTADO / NÃO CONFIRMADO (2:42).
+- **Trilha:** pad sintético suave em faixa separada (`trilha.wav`), pode ser trocada.
+- **Revisar de ouvido:** "Mapiá" no lugar de "Mapear" em 0:19 e em 1:00 pode ser só erro do reconhecimento automático; conferir se a palavra está clara.
+- **Ainda pendente:** conferência da entrevista original da IGN (ver lista acima).

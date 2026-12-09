@@ -32,6 +32,13 @@
 - Cartão simples com "8 indicações" e "Jogo do Ano · Direção de Jogo". Sem logo do TGA nem troféu (marca de terceiros).
 - Fechamento: pergunta na tela. Sem música de licença duvidosa; sem efeito sonoro.
 
+## Montagem final (09/12/2026)
+- **Voz recebida:** 0:20,6, segue o roteiro (reconhecimento automático confirma: "oito indicações", "Jogo do Ano", "melhor direção de jogo", "quinta, dia 10, às nove e meia da noite, no horário de Brasília").
+- **Short:** 0:22,0, 1080×1920, −14,7 LUFS, pico −1,5 dBFS.
+- **Imagens:** acervo do curso, pastas Cenários (supercarro roxo, calçadão) e Perseguições (helicóptero sobre arranha-céus), em vertical sem recorte. Um trecho com pedestre caído foi trocado por outro limpo.
+- **Na tela:** cartão "8 indicações · Jogo do Ano · Melhor Direção de Jogo" e cartão "Cerimônia · quinta, 10/12 · 21h30 (Brasília)". Sem logo do evento nem troféu.
+- **Atenção:** o horário em Brasília é conversão (19h30 EST); conferir no site oficial antes de publicar.
+
 ## Publicação
 **Título:** GTA 6 no The Game Awards: o que está em disputa
 **Alternativa:** GTA 6 tem 8 indicações ao Game Awards. Merece o Jogo do Ano?
