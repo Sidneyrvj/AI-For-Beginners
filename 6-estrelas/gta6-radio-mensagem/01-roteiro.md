@@ -115,3 +115,26 @@ Short primeiro, longo logo depois (sugestão: Short às 19h, longo às 20h30, ou
 2. Gravar as duas vozes (longo e Short) e enviar os WAVs.
 3. Decidir a data de publicação.
 4. Quando o áudio chegar: transcrever, checar "Michael Bibi", "CircoLoco", "P0LTERGEIST", montar, gerar capas e preencher os capítulos.
+
+## 6. Montagem final (15/12/2026)
+
+- Longo: 3:27,5 (voz 3:07,5 + 20 s de tela final), 1920×1080, 30 fps, −14,5 LUFS. Só gameplay do acervo (Cenários 16x9). Nenhum áudio do jogo; trilha sintética suave, com ducking.
+- Short: 29,8 s, 1080×1920, −14,5 LUFS. Clipes de Cenários 16x9 recortados para vertical a partir dos originais 4K.
+- Nenhum clipe mostra o local da mensagem; os rodapés dizem "imagens ilustrativas".
+- Clipes descartados: ataque de jacaré (violência), praia com minimapa (HUD), arquivos de terceiros.
+
+Capítulos reais do longo (para a descrição):
+```
+0:00 A pergunta
+0:25 Onde está
+0:48 O que a voz diz
+1:23 O que jogadores tentaram
+1:56 Outras teorias
+2:22 O que a Rockstar disse
+2:44 Como ouvir
+2:58 Conclusão
+```
+
+Thumbnails (1280×720): A "OUÇA NO 1:48", B "UM FAROL QUE SOME?", C "CIDADE SOB A GRAMA?". Capa do Short: "COMO OUVIR A VOZ". Sem selo do canal; canto inferior direito livre. Sugestão de teste: A × C (B repete a frase mais forte e a imagem não mostra farol).
+
+Pendente: o usuário ouvir a faixa no jogo (~1:48) e confirmar o relato; a voz diz "Rhythm of the Night" e "Circo Loco" certinho? (a transcrição automática errou os nomes; conferir de ouvido).
