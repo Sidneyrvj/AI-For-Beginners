@@ -52,3 +52,8 @@ Três mistérios, nenhuma resposta confirmada. Se você tiver uma pista com font
 - Usuário confirmar nomes e gravar a voz.
 - Conferir os diários direto no jogo/guia antes de publicar.
 - Short de sexta: 1 mistério isolado (Kraken: criatura ou escultura?).
+
+## Tipografia
+- Todas as letras do vídeo (títulos, legendas, cartões, thumbnails, capa do Short) usam **Anton** (Google Fonts, licença OFL), em `fonts/Anton-Regular.ttf`.
+- Anton é condensada e só tem peso Regular: para destaque usar tamanho maior e a cor dourada (255,197,61), com contorno escuro; texto em caixa alta.
+- Conferir acentos (É, Ã, Ç) em cada cartão antes de renderizar.
