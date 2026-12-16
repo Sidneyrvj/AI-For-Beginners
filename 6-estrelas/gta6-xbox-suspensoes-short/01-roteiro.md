@@ -82,3 +82,10 @@ Comentário fixado: "Sua conta foi suspensa por causa dessa conquista? Conta se 
 1. Gravar o WAV (~135 palavras, alvo 50 s).
 2. Conferir o texto original do post do Xbox Support antes de publicar (não consegui abrir o X; o roteiro parafraseia).
 3. Conferir se houve atualização depois de 14/12 (prazo, número de contas).
+
+## 7. Montagem final (16/12/2026)
+
+- Short: 52,4 s (voz 51,9 s), 1080×1920, −15,1 LUFS, pico −1,4 dBFS.
+- Estrutura: cena (gancho) → 3 cartões (REPORTADO, CONFIRMADO, NÃO INFORMADO) → 2 cenas (orientação e pergunta). Sem tela simulada do Xbox, sem o palavrão, sem efeitos sonoros; só trilha suave.
+- Capa: "SUSPENSO POR UMA CONQUISTA · e o Xbox admitiu o erro" (capa_short_xbox.jpg).
+- Pendente antes de publicar: conferir o post original do Xbox Support e se houve atualização depois de 14/12.
