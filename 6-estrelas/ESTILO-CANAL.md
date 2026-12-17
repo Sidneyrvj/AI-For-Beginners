@@ -15,3 +15,4 @@ Vídeos de referência: cO25g3RgFks e hGS23LooGZA; canal @GrandGabe1 (GTA 6, lon
 - **Áudio:** trilha eletrônica rítmica ao fundo (só sintetizada por nós, sem faixa licenciada) + efeitos discretos de clique/transição. O pedido anterior de NÃO exagerar vale: efeitos baixos, curtos e raros.
 - **Cor:** contraste alto, saturação levemente aumentada, tons quentes no gameplay, frios nos cartões.
 - **Gancho:** começa direto em gameplay + pergunta/fato nos primeiros 5–10 s. **Final:** CTA para comentários.
+- **Estética do GrandGabe1 (miniaturas):** cores saturadas e contraste alto (ciano/verde-água + rosa/dourado), um sujeito grande em primeiro plano, ícones simples (ex.: círculo vermelho de "proibido") sobre a cena, poucas palavras grandes. Aplicar com gameplay do acervo; NÃO usar logos/artes de terceiros nem rostos gerados que imitem pessoas reais.
