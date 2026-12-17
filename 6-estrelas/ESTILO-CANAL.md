@@ -16,3 +16,6 @@ Vídeos de referência: cO25g3RgFks e hGS23LooGZA; canal @GrandGabe1 (GTA 6, lon
 - **Cor:** contraste alto, saturação levemente aumentada, tons quentes no gameplay, frios nos cartões.
 - **Gancho:** começa direto em gameplay + pergunta/fato nos primeiros 5–10 s. **Final:** CTA para comentários.
 - **Estética do GrandGabe1 (miniaturas):** cores saturadas e contraste alto (ciano/verde-água + rosa/dourado), um sujeito grande em primeiro plano, ícones simples (ex.: círculo vermelho de "proibido") sobre a cena, poucas palavras grandes. Aplicar com gameplay do acervo; NÃO usar logos/artes de terceiros nem rostos gerados que imitem pessoas reais.
+- **Shorts:** sem a frase de topo ("GTA 6 · TEMA"); manter só legenda, cartões e o crédito do acervo no rodapé.
+- **Para não ter cara de IA:** cortes de duração irregular (1,9–3,2 s), zoom alternando entrada/saída e leve deslocamento lateral, grão de filme, cartões sobre gameplay borrado em movimento (nunca fundo chapado), painéis semitransparentes, sem texto gerado por IA nem rostos sintéticos.
+- **Miniaturas (estilo Grand Gabe):** frame do acervo saturado, texto Anton enorme (branco + dourado), círculo/seta vermelhos e "?" sobre o ponto do mistério.
