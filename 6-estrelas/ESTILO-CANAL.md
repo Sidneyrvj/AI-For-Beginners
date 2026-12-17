@@ -5,3 +5,13 @@
 - Thumbnails: sem selo "6 Estrelas", 3–5 palavras, canto inferior direito livre.
 - Imagens: só acervo do curso (Pós-lançamento, 16x9), crédito "Imagens ilustrativas · acervo do curso".
 - Selos editoriais: CONFIRMADO / REPORTADO / RUMOR / ESPECULAÇÃO / NÃO VERIFICADO.
+
+## Referência de edição (análise vidIQ, 17/12/2026)
+Vídeos de referência: cO25g3RgFks e hGS23LooGZA; canal @GrandGabe1 (GTA 6, longos de 8–16 min, títulos diretos e provocativos).
+- **Ritmo:** cortes a cada 2–3 s (máx. 5 s); zoom lento (push-in) em gameplay para dar ênfase.
+- **Legenda:** caixa alta, fonte grossa, branca com contorno preto; palavra-chave em cor viva (aqui: dourado do canal). Animação leve: zoom-in/slide-in.
+- **Cartões de dado:** caixas flutuantes para estatísticas, tweets e manchetes, com entrada suave.
+- **Transições:** corte seco, às vezes blur/zoom curto; sem wipes chamativos.
+- **Áudio:** trilha eletrônica rítmica ao fundo (só sintetizada por nós, sem faixa licenciada) + efeitos discretos de clique/transição. O pedido anterior de NÃO exagerar vale: efeitos baixos, curtos e raros.
+- **Cor:** contraste alto, saturação levemente aumentada, tons quentes no gameplay, frios nos cartões.
+- **Gancho:** começa direto em gameplay + pergunta/fato nos primeiros 5–10 s. **Final:** CTA para comentários.
