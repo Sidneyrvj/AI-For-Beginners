@@ -57,3 +57,6 @@ Três mistérios, nenhuma resposta confirmada. Se você tiver uma pista com font
 - Todas as letras do vídeo (títulos, legendas, cartões, thumbnails, capa do Short) usam **Anton** (Google Fonts, licença OFL), em `fonts/Anton-Regular.ttf`.
 - Anton é condensada e só tem peso Regular: para destaque usar tamanho maior e a cor dourada (255,197,61), com contorno escuro; texto em caixa alta.
 - Conferir acentos (É, Ã, Ç) em cada cartão antes de renderizar.
+
+## Miniatura escolhida
+- **A: "O QUE É ISSO?"** (`thumbnails/thumb_A_o_que_e_isso.jpg`). Título sugerido para combinar: "3 mistérios de GTA 6 que ninguém resolveu" (o título não repete a frase da miniatura).
