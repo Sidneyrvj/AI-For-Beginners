@@ -19,3 +19,12 @@ Vídeos de referência: cO25g3RgFks e hGS23LooGZA; canal @GrandGabe1 (GTA 6, lon
 - **Shorts:** sem a frase de topo ("GTA 6 · TEMA"); manter só legenda, cartões e o crédito do acervo no rodapé.
 - **Para não ter cara de IA:** cortes de duração irregular (1,9–3,2 s), zoom alternando entrada/saída e leve deslocamento lateral, grão de filme, cartões sobre gameplay borrado em movimento (nunca fundo chapado), painéis semitransparentes, sem texto gerado por IA nem rostos sintéticos.
 - **Miniaturas (estilo Grand Gabe):** frame do acervo saturado, texto Anton enorme (branco + dourado), círculo/seta vermelhos e "?" sobre o ponto do mistério.
+
+## Estilo dos Shorts (referência: 2 Shorts analisados via vidIQ em 18/12/2026) — vale para todos os próximos Shorts
+- **Layout:** gameplay 16:9 centralizado na vertical; topo e rodapé com a mesma imagem espelhada e desfocada (nunca recortar o 16:9 para 9:16).
+- **Gancho:** título grande no topo (branco + dourado, Anton) nos 3 primeiros segundos.
+- **Legenda:** 2–3 palavras por vez, centro-inferior (abaixo da faixa do gameplay), branca com palavra-chave amarela, contorno preto grosso + sombra, "pop-in" de 110% → 100%.
+- **Setas:** vermelhas, curvas, com contorno preto, apontando o detalhe no gameplay. Selos (REPORTADO, CONFIRMADO, NÃO CONFIRMADO) e cartões sobre fundo desfocado quando não há imagem permitida.
+- **Cortes:** secos, 1,5–4 s, sem zoom digital. Cor quente, saturação +15%, nitidez leve.
+- **Áudio:** batida lo-fi sintetizada por nós (−18 a −22 dB sob a voz), whoosh curto em cortes/setas, clique sutil nos cartões. Sem faixa licenciada.
+- **Motor:** `6-estrelas/_motor/ref_short.py` (+ `cfg_*.py` como exemplo).
