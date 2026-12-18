@@ -28,3 +28,4 @@ Vídeos de referência: cO25g3RgFks e hGS23LooGZA; canal @GrandGabe1 (GTA 6, lon
 - **Cortes:** secos, 1,5–4 s, sem zoom digital. Cor quente, saturação +15%, nitidez leve.
 - **Áudio:** batida lo-fi sintetizada por nós (−18 a −22 dB sob a voz), whoosh curto em cortes/setas, clique sutil nos cartões. Sem faixa licenciada.
 - **Motor:** `6-estrelas/_motor/ref_short.py` (+ `cfg_*.py` como exemplo).
+- **Gameplay em tela inteira (a partir de 18/12):** quando o usuário fornecer gameplay próprio, usar `("full")` no motor: vertical entra direto; 16:9 é recortado. Legenda, selos, setas e áudio continuam iguais; ajustar a posição da legenda para não cobrir o HUD.

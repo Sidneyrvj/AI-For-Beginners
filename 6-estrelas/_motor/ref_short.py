@@ -17,6 +17,14 @@ GRADE = "eq=saturation=1.15:contrast=1.05,unsharp=5:5:0.6"
 def sh(cmd): subprocess.run(cmd, check=True)
 
 
+def full_clip(src, ss, dur, out, xfrac=0.5):
+    """gameplay em tela inteira: vertical entra direto; 16:9 é recortado (xfrac = posição horizontal do recorte 0..1)."""
+    n = int(round(dur * FPS))
+    vf = f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-{W})*{xfrac}:(ih-{H})/2,{GRADE},format=yuv420p"
+    sh(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(ss), "-i", src, "-vf", vf, "-frames:v", str(n), "-an",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", str(FPS), out])
+
+
 def band_clip(src, ss, dur, out, with_fg=True, dark=0.0):
     n = int(round(dur * FPS))
     if with_fg:
@@ -161,7 +169,8 @@ def build(cfg):
     segs = []; sfx = []
     for i, s in enumerate(cfg["segs"]):
         t0, t1, kind = s[0], s[1], s[2]; out = f"{WORK}/seg_{i:02d}.mp4"
-        if kind == "clip": band_clip(s[3], s[4], t1 - t0, out)
+        if kind == "full": full_clip(s[3], s[4], t1 - t0, out)
+        elif kind == "clip": band_clip(s[3], s[4], t1 - t0, out)
         else: band_clip(s[3], s[4], t1 - t0, out, with_fg=False, dark=0.12)
         segs.append(out); sfx.append((t0, "whoosh"))
     with open(f"{WORK}/list.txt", "w") as f:
