@@ -27,7 +27,7 @@ Status: roteiro v1, aguardando WAV. Pesquisa de 23/12/2026 (resumos de busca; Me
 
 NÃO usar: "GTA 6 é o pior/melhor", cálculo exato do Metacritic, qualquer afirmação de que o review bomb "causou" a queda do Metascore (usuário não entra na conta), a nota atual sem conferir ao vivo.
 
-## Roteiro de voz (~2.700 palavras, 10–12 min)
+## Roteiro de voz (~2.350 palavras; no ritmo da gravação anterior, cerca de 9 a 10 min, e 10–12 com pausas e imagens)
 
 **ABERTURA**
 
@@ -123,6 +123,18 @@ E tem outro ponto: na lista de jogos com notas altíssimas existem outros nomes 
 
 Eu não estou dizendo que a nota não importa. Importa. Ela influencia vendas, atenção, discussão. Mas é um indicador, não um veredito.
 
+**BLOCO 5B — A ROCKSTAR E AS NOTAS ALTAS**
+
+Existe ainda um contexto que ajuda a medir o tamanho desse 98.
+
+Segundo as reportagens, GTA 4 ficou com 98 no Metacritic e GTA 5, com 97. Ou seja: a Rockstar já esteve duas vezes no grupo dos jogos mais aclamados da história, com notas que, para a maioria dos estúdios, seriam o melhor resultado da carreira.
+
+Isso muda a pergunta. Em vez de "GTA 6 perdeu um recorde?", talvez a pergunta mais útil seja: o que significa um jogo chegar ao lançamento com 98 ou 99, no meio de uma das maiores expectativas que a indústria já viu?
+
+Significa, no mínimo, que a crítica especializada, em peso, achou o jogo excepcional. A Guinness World Records chegou a publicar, em dezembro, um texto tratando GTA 6 como o segundo jogo a chegar ao 99 no Metacritic. Isso é reportado, e vale confirmar a data exata, porque a nota mexeu depois.
+
+E uma observação: quando todo mundo olha só o topo, a gente esquece do que está embaixo. Entre um 98 e um 99 existem, em termos práticos, poucas análises. A diferença é real para o ranking, mas é pequena para quem joga. Um jogo de 98 não é um jogo "pior" no sentido que a gente costuma imaginar.
+
 **BLOCO 6 — O OUTRO LADO: A NOTA DOS JOGADORES**
 
 E aqui entra aquilo que eu pedi para você guardar: a nota dos usuários.
@@ -137,6 +149,16 @@ E isso conecta com a própria análise do Jimquisition, que citava os 30 quadros
 
 Lembrando: a nota dos usuários não entra no Metascore. Então o review bombing, mesmo existindo, não explica a queda de 99 para 98. Quem explica é a análise de 70.
 
+**BLOCO 6B — UMA SEGUNDA RÉGUA: O OPENCRITIC**
+
+Se você quer outro termômetro, existe o OpenCritic, que também reúne análises de críticos.
+
+Em uma leitura de meados de dezembro, publicada por um veículo, o OpenCritic mostrava GTA 6 com média de 98 entre os principais críticos, e 100 por cento deles recomendando o jogo, em cerca de 165 análises. É uma leitura reportada, e esses números mudam.
+
+Repare no que isso mostra: mesmo depois da análise de 70, o consenso dos críticos continua altíssimo. O que mudou foi a posição num ranking específico, não a percepção geral.
+
+E tem uma segunda lição. Cada agregador conta de um jeito. O Metacritic usa pesos secretos. O OpenCritic usa outra metodologia. Por isso o mesmo jogo pode ter números ligeiramente diferentes em cada um. Quando alguém te mostra uma nota como se fosse uma verdade única, desconfie: pergunte de onde ela vem.
+
 **BLOCO 7 — O QUE ISSO MUDA NA PRÁTICA**
 
 Então, o que muda na prática?
@@ -146,6 +168,16 @@ Para o jogo, quase nada. As vendas de GTA 6 não dependem de um ponto no Metacri
 Para o debate, muda bastante. Porque cada ponto do topo vira argumento em discussão de fã. É por isso que a notícia circulou tanto.
 
 Para você, que está decidindo se compra ou se joga, a lição prática é olhar além do número. Ler o que as análises dizem. Ver em qual plataforma você vai jogar. E conferir o desempenho, porque é onde estão as críticas mais consistentes.
+
+Vou dar um exemplo concreto de como eu leria essas notas, se estivesse decidindo.
+
+Primeiro, eu olharia a plataforma. Se você joga no PS5 padrão, as críticas sobre os trinta quadros por segundo te afetam mais do que quem joga no PS5 Pro. A nota geral não te diz isso.
+
+Segundo, eu olharia o número de análises. Uma nota com poucas análises é instável. Uma com muitas é mais sólida.
+
+Terceiro, eu leria pelo menos uma análise positiva e uma mista. Elas costumam apontar pontos diferentes, e o seu gosto vai dizer qual pesa mais para você.
+
+E, por último, eu deixaria a nota para depois. Primeiro vem a pergunta: esse tipo de jogo me interessa?
 
 E ainda há um aviso: o Metacritic muda. Algumas fontes já escreveram que a nota tem variado. Então, se você estiver vendo este vídeo daqui a algumas semanas, vá direto ao Metacritic conferir o número de hoje. Eu gravei com os dados que reuni até aqui.
 
