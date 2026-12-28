@@ -256,6 +256,11 @@ def make_seg(i):
             fg = draw_card(kind, k / FPS, t0, o); sh = Image.new("RGBA", (W, H), (0, 0, 0, 70)); sh.alpha_composite(fg); p.stdin.write(sh.tobytes())
     p.stdin.close(); p.wait(); return out
 
+for _i, (_a, _b, _k, _o) in enumerate(SEGS):
+    if _o.get("src") in ("v_picape_floresta", "v_jetski_iate"):
+        _o["src"] = "v_hora_azul"; _o["ss"] = 4.0; _p = f"{WORK}/seg_{_i:03d}.mp4"
+        if os.path.exists(_p): os.remove(_p)
+
 def check():
     prev = 0.0; bad = []
     for t0, t1, k, o in SEGS:
