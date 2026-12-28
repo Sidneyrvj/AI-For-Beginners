@@ -6,19 +6,20 @@ import engine_pc as E
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE = "/root/.claude/uploads/33eebfc9-359b-5d83-ab7a-851f9b39f340/00e68cdf-gta6_expansao_narracao_compacta.wav"
-WORK = "/tmp/6e3/work_exp"; os.makedirs(WORK, exist_ok=True)
-OUT = "/tmp/6e3/out/video_expansao.mp4"
+WORK = "/tmp/6e3/work_exp2"; os.makedirs(WORK, exist_ok=True)
+OUT = "/tmp/6e3/out/video_expansao_v2.mp4"
 MODE = sys.argv[1] if len(sys.argv) > 1 else "all"
 load_tr(f"{HERE}/transcricao.txt")
 VOICE_END = 407.44; END_SCREEN = 20.0; TOTAL = VOICE_END + END_SCREEN
-BAD = {"n_supercarro_roxo", "n_lancha_mansoes", "n_furacao_rodovia", "n_metro_noite", "m_drift_centro", "m_heli_dia", "m_praia_guardasois", "m_cupe_porsol", "r_trilha_floresta"}
+BAD = {"v_aviao_vice", "v_calcadao_praia", "v_trem_baia", "n_supercarro_roxo", "n_lancha_mansoes", "n_furacao_rodovia", "n_metro_noite", "m_drift_centro", "m_heli_dia", "m_praia_guardasois", "m_cupe_porsol", "r_trilha_floresta"}
 POOL = [n for n in sorted(SRCS) if n not in BAD and n not in set(os.environ.get("PC_EXCL", "").split(","))]
 # ordem intercalada dia/noite/cenários para variar
 random_order = ["n_heli_arranha", "m_skyline_noite", "r_ponte_keys", "n_lambo_noite", "m_ocean_neon", "r_estrada_lake", "n_rodovia_roxo", "r_aerobarco_pantano",
                 "m_centro_arranha", "n_supercarro_roxo", "r_tempestade_praia", "n_ponte_estaiada", "m_neon_rosa", "r_incendio_estrada", "n_biplano", "m_orla_chuva",
                 "r_jetski_keys", "n_noite_neon", "r_pier_amanhecer", "n_rodovia_baia", "r_passarela_pantano", "n_por_sol_rodovia", "r_marina_noite", "n_tunel_noite",
                 "m_rodovia_skyline", "n_lancha_mansoes", "r_mansoes_canal", "n_furacao_rodovia", "r_pantano_agua", "n_metro_noite", "n_ponte_starfish"]
-POOL = [n for n in random_order if n in POOL] + [n for n in POOL if n not in random_order]
+POOL = [n for n in POOL if n.startswith("v_")] or POOL
+print("POOL", len(POOL))
 _k = [0]
 def pick(d):
     for _ in range(len(POOL)):
@@ -236,7 +237,7 @@ def make_seg(i):
         p.stdin.close(); p.wait(); return out
     pan = f"scale=2150:1210:flags=lanczos,crop={W}:{H}:x='(in_w-out_w)*{'t' if o['_dir'] > 0 else f'({d:.3f}-t)'}/{d:.3f}':y='(in_h-out_h)*0.5'"
     is_card = kind != "clip"
-    base = f"[0:v]fps={FPS},{pan},setsar=1" + (",gblur=sigma=6,eq=brightness=-0.12:saturation=1.0" if is_card else ",eq=contrast=1.04:saturation=1.02") + ",vignette=PI/6"
+    base = f"[0:v]fps={FPS},{pan},setsar=1" + (",gblur=sigma=2.5,eq=brightness=-0.2:saturation=1.25:contrast=1.1,colorbalance=bs=0.12:rs=-0.08" if is_card else ",eq=contrast=1.08:saturation=1.18,colorbalance=rs=0.06:bs=-0.05") + ",vignette=PI/6"
     use_fg = is_card or layer_active(t0, t1)
     inputs = (["-stream_loop", "-1"] if o["ss"] + d > dur_of(o["src"]) - 0.2 else []) + ["-ss", f"{o['ss']:.3f}", "-i", SRCS[o["src"]]]
     if not use_fg:
