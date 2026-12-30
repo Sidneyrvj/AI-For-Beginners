@@ -30,16 +30,16 @@ if KEY == "A":
     EV = [  # (âncora, clip, ss, evento)
         (0.0, "y_suv_centro", 4, dict(kind="big", lines=[("GTA QUASE NASCEU", WHT, 118), ("COMO JOGO", GOLD, 150), ("DE POLÍCIA", GOLD, 150)], y=930)),
         ("Antes de se chamar", "y_ferrovia", 6, dict(kind="paper", title="ANTES DO GTA", big="RACE'N'CHASE", small="DMA Design · Escócia", chip=("CONFIRMADO", GRN, "documento de design"))),
-        ("O documento de design", "y_racha", 5, dict(kind="paper", title="DOCUMENTO DE DESIGN", big="MARÇO DE 1995", small="corrida e perseguição · vista de cima", chip=("CONFIRMADO", GRN, "publicado em 2011"))),
+        ("O documento de design", "y_r32", 14, dict(kind="paper", title="DOCUMENTO DE DESIGN", big="MARÇO DE 1995", small="corrida e perseguição · vista de cima", chip=("CONFIRMADO", GRN, "publicado em 2011"))),
         ("jogaria como policial", "y_orla_6est", 4, dict(kind="big", lines=[("VOCÊ JOGARIA", WHT, 130), ("COMO POLICIAL", GOLD, 140)], y=980)),
         ("Só que o projeto atrasou", "y_r32", 6, dict(kind="big", lines=[("MAS O PROJETO", WHT, 120), ("ATRASOU", REDC, 190)], y=1000)),
         ("Era pra sair", "y_cacajato", 5, dict(kind="paper", title="PREVISTO", big="JULHO DE 1996", small="depois de ~18 meses", chip=None)),
         ("Acabou levando", "y_suv_centro", 14, dict(kind="count", n=30, pre="ACABOU LEVANDO QUASE", post="MESES", y=1000)),
         ("Se você gosta de bastidores", "y_ferrovia", 15, dict(kind="cta", txt="SE INSCREVE NO CANAL", sub="a virada vem agora")),
-        ("Segundo relatos do Making", "y_racha", 14, dict(kind="big", lines=[("SEGUNDO O", WHT, 120), ("MAKING OF", GOLD, 160)], y=980, chip=("REPORTADO", GOLD, "relatos do making of"))),
+        ("Segundo relatos do Making", "y_suv_centro", 18, dict(kind="big", lines=[("SEGUNDO O", WHT, 120), ("MAKING OF", GOLD, 160)], y=980, chip=("REPORTADO", GOLD, "relatos do making of"))),
         ("E essa dificuldade", "y_orla_6est", 14, dict(kind="big", lines=[("A IDEIA VIROU", WHT, 120), ("O LADO DO CRIME", GOLD, 120)], y=1000, color=True)),
         ("no jogo que chegou", "y_r32", 15, dict(kind="paper", title="O JOGO CHEGOU EM", big="1997", small="PC e PlayStation", chip=("CONFIRMADO", GRN, "lançamento"), color=True)),
-        ("Qual o jogo da Rockstar", "y_cacajato", 15, dict(kind="big", lines=[("QUAL JOGO DA", WHT, 120), ("ROCKSTAR MAIS", WHT, 120), ("MUDOU?", GOLD, 190)], y=900, color=True)),
+        ("Qual o jogo da Rockstar", "y_ferrovia", 22, dict(kind="big", lines=[("QUAL JOGO DA", WHT, 120), ("ROCKSTAR MAIS", WHT, 120), ("MUDOU?", GOLD, 190)], y=900, color=True)),
         ("Comenta aqui", "y_suv_centro", 22, dict(kind="big", lines=[("COMENTA", GOLD, 220), ("AQUI EMBAIXO", WHT, 110)], y=1000, color=True)),
     ]
 else:
@@ -48,13 +48,13 @@ else:
         ("Foi GTA V", "y_supercarros", 6, dict(kind="big", lines=[("GTA V", GOLD, 240), ("SETEMBRO DE 2013", WHT, 100)], y=980)),
         ("A Take Two confirmou", "y_banco_fuga", 7, dict(kind="count", n=800, pre="24 HORAS", post="MILHÕES DE DÓLARES", y=1000, money=True, chip=("CONFIRMADO", GRN, "Take-Two"))),
         ("1 bilhão de dólares", "y_carro_forte", 5, dict(kind="count", n=1000, pre="3 DIAS", post="MILHÕES · US$ 1 BILHÃO", y=1000, money=True, chip=("CONFIRMADO", GRN, "Take-Two"))),
-        ("Para ter noção", "y_racha", 8, dict(kind="bars")),
+        ("Para ter noção", "y_ferrovia", 4, dict(kind="bars")),
         ("O Guinness reconheceu", "y_lombank", 6, dict(kind="big", lines=[("MAIOR RECEITA EM", WHT, 100), ("24 HORAS", GOLD, 200)], y=980, chip=("CONFIRMADO", GRN, "Guinness"))),
         ("contou 6 recordes", "y_lancha_ilha", 7, dict(kind="count", n=6, pre="GUINNESS CONTOU", post="RECORDES MUNDIAIS", y=1000, big=True)),
         ("Se você gosta de ver", "y_r32", 6, dict(kind="cta", txt="SE INSCREVE NO CANAL", sub="tem mais um detalhe agora")),
         ("O Guinness também estimou", "y_suv_centro", 6, dict(kind="count", n=11.2, pre="ESTIMATIVA NO 1º DIA", post="MILHÕES DE CÓPIAS", y=960, dec=True, chip=("REPORTADO", GOLD, "Guinness"), stamp="UNIDADES NÃO CONFIRMADAS")),
         ("Você acha que GTA 6", "y_ferrovia", 10, dict(kind="big", lines=[("GTA 6 BATE", WHT, 170), ("ESSE RECORDE?", GOLD, 150)], y=960)),
-        ("Comenta aqui", "y_cacajato", 12, dict(kind="big", lines=[("COMENTA", GOLD, 220), ("AQUI EMBAIXO", WHT, 110)], y=1000)),
+        ("Comenta aqui", "y_banco_fuga", 18, dict(kind="big", lines=[("COMENTA", GOLD, 220), ("AQUI EMBAIXO", WHT, 110)], y=1000)),
     ]
 # resolve âncoras
 ST = [(0.0 if isinstance(a, float) else at(a)) for a, *_ in EV]
@@ -80,7 +80,7 @@ def fit(d, s, sz, maxw=W - 90):
     while d.textlength(s, font=f) > maxw and sz > 30: sz -= 4; f = FA(sz)
     return f
 def chip(d, txt, col, sub, y, tl):
-    al = ease(tl / 0.25); f = FA(54); w = d.textlength(txt, font=f) + 70
+    col = col[:3]; al = ease(tl / 0.25); f = FA(54); w = d.textlength(txt, font=f) + 70
     d.rounded_rectangle([W / 2 - w / 2, y, W / 2 + w / 2, y + 84], radius=14, fill=(14, 15, 20, int(235 * al)), outline=col + (int(255 * al),), width=5)
     d.text((W / 2, y + 42), txt, font=f, fill=col + (int(255 * al),), anchor="mm")
     if sub: d.text((W / 2, y + 112), sub, font=FA(34), fill=(255, 255, 255, int(220 * al)), anchor="mm")
