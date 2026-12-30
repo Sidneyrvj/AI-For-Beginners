@@ -13,10 +13,10 @@ Antes de gravar: conferir S1–S7 nas fontes e me avisar o que mudou.
 
 ## VOZ
 
-### Abertura
-A Take-Two registrou uma marca chamada SIXM. Nos documentos aparecem servidores dedicados, modificações de jogos multiplayer e conteúdo criado por jogadores. O que ninguém mostrou até agora é uma ligação com GTA 6. Neste vídeo eu vou separar o que está escrito nos pedidos, o que é comparação de um site, e o que é palpite. E no final eu te mostro uma tabela com cada coisa no seu lugar.
+### Abertura (gancho nos 3 primeiros segundos)
+[0–3 s] A Take-Two registrou um nome que lembra o FiveM.
 
-Eu uso selos neste canal: confirmado, reportado, especulação. Fica comigo até o fim, porque o ponto que mais muda a leitura dessa história só aparece no último bloco.
+[3–15 s] Os documentos falam em servidores dedicados, mods e conteúdo de jogadores. Mas nenhum deles cita GTA 6. Então essa marca é o futuro do GTA RP, ou só um nome em um papel? Neste vídeo eu separo o que está escrito, o que é comparação de um site e o que é palpite. E no último bloco tem um ponto que muda a leitura de toda essa história.
 
 ### Bloco 1 — O pedido
 Vamos começar pelo que dá para verificar. Segundo a imprensa que acompanhou os registros, a Take-Two apresentou um pedido de marca para SIXM no Reino Unido em 21 de dezembro de 2026. Dois dias depois, em 23 de dezembro, veio o pedido nos Estados Unidos, que reivindica prioridade do pedido britânico.
@@ -51,10 +51,9 @@ Um site, o SteamDB, publicou uma comparação. Segundo essa análise, os 35 iten
 
 Eu quero ser cuidadoso aqui, porque essa é a parte mais forte da tese, e também a mais frágil. É a comparação de um único site. Eu não fiz essa conferência item por item, e uma lista de serviços de software para servidores de jogos naturalmente se parece com qualquer outra lista do mesmo tipo. Semelhança não é prova de parentesco. Isso é análise de um site, classificada aqui como reportado.
 
-Se você está gostando de ver esse tipo de conferência, se inscreve no canal.
 
 ### Bloco 4 — O elo com a Rockstar
-Existe um fato que dá peso à comparação. A Rockstar anunciou, na sua Newswire, que a Cfx.re, a equipe por trás do FiveM e do RedM, passou a fazer parte da empresa. Isso é um fato anunciado pela própria Rockstar.
+A Rockstar anunciou, na sua Newswire, que a Cfx.re, a equipe por trás do FiveM e do RedM, passou a fazer parte da empresa. Isso é um fato anunciado pela própria Rockstar.
 
 Isso significa que a Rockstar, que pertence ao grupo da Take-Two, já controla a equipe da plataforma de servidores que mais cresceu em volta de GTA. É por isso que a pergunta faz sentido. Mas fazer sentido não é a mesma coisa que estar confirmado. Nenhum documento liga o SIXM à Cfx.re.
 
