@@ -28,7 +28,6 @@ Capítulos
 8:10 O quadro final
 9:11 Sua vez
 
-Imagens ilustrativas do jogo · acervo do curso.
 Inscreva-se no canal e ative o sininho para acompanhar as atualizações.
 
 #GTA6 #SIXM #FiveM #GTARP #Rockstar

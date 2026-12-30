@@ -127,7 +127,6 @@ def layer(t):
                 bw = (W - 220) * (val / 800) * pp; d.rectangle([90, yy, 90 + bw, yy + 110], fill=col + (255,))
                 if pp > 0.05: d.text((100 + bw, yy + 55), f"{int(val * pp)} MI", font=FA(70), fill=INK + (255,) if bw > 380 else WHT[:3] + (255,), anchor="lm") if bw > 380 else d.text((90 + bw + 14, yy + 55), f"{int(val * pp)} MI", font=FA(70), fill=WHT[:3] + (255,), anchor="lm")
             d.text((W / 2, 1400), "recorde anterior × recorde novo", font=FA(36), fill=(185, 190, 200, 255), anchor="mm")
-    d.text((W / 2, H - 70), "Imagens ilustrativas · acervo do curso", font=FA(34), fill=(255, 255, 255, 190), anchor="mm")
     return im
 
 def main():

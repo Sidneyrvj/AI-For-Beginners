@@ -54,7 +54,7 @@ S = [
     (A("são quatro sinais"), "sinais", {}),
     (A("Vamos ao quadro prometido"), "quadro", {}),
     (A("E o ponto que muda a leitura"), "ponto", {}),
-    (A("Antes de fechar"), "clip", dict(note="UMA RESSALVA", sub=["Tudo vem de reportagens", "Confira nos sites oficiais"], low="Imagens ilustrativas do jogo · acervo do curso")),
+    (A("Antes de fechar"), "clip", dict(note="UMA RESSALVA", sub=["Tudo vem de reportagens", "Confira nos sites oficiais"], low=None)),
     (A("Se a Rockstar lançasse"), "pergunta", {}),
     (VOICE_END, "end", {}),
 ]
@@ -65,7 +65,6 @@ for i in range(len(S) - 1): SEG.append((S[i][0], S[i + 1][0], S[i][1], dict(S[i]
 SEG[:] = [s for s in SEG if s[2] != "fim"]
 
 lower("CASO SIXM · PEDIDO DE MARCA DA TAKE-TWO", 0.3, 4.0)
-lower("Imagens ilustrativas do jogo · acervo do curso", 120.0, 4.0)
 
 # ---------------------------------------------------------------- desenho
 def board(D, t, tab):
