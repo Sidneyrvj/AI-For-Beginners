@@ -52,7 +52,9 @@ Um site, o SteamDB, publicou uma comparação. Segundo essa análise, os 35 iten
 Eu quero ser cuidadoso aqui, porque essa é a parte mais forte da tese, e também a mais frágil. É a comparação de um único site. Eu não fiz essa conferência item por item, e uma lista de serviços de software para servidores de jogos naturalmente se parece com qualquer outra lista do mesmo tipo. Semelhança não é prova de parentesco. Isso é análise de um site, classificada aqui como reportado.
 
 
-### Bloco 4 — O elo com a Rockstar
+### Bloco 4B — O elo com a Rockstar
+Existe um fato que dá peso a essa comparação, e ele vem da própria Rockstar. Já vou te mostrar. Mas antes, um pedido rápido: esse pedido de marca está só no começo, e eu vou acompanhar o que acontecer com ele. Se você quer ver a atualização assim que houver algo oficial, se inscreve no canal e ativa o sininho. Agora, o fato.
+
 A Rockstar anunciou, na sua Newswire, que a Cfx.re, a equipe por trás do FiveM e do RedM, passou a fazer parte da empresa. Isso é um fato anunciado pela própria Rockstar.
 
 Isso significa que a Rockstar, que pertence ao grupo da Take-Two, já controla a equipe da plataforma de servidores que mais cresceu em volta de GTA. É por isso que a pergunta faz sentido. Mas fazer sentido não é a mesma coisa que estar confirmado. Nenhum documento liga o SIXM à Cfx.re.
